@@ -1,6 +1,4 @@
-[About](Home)
-
-[Index](Index)
+[Home](Home)
 
 - 2015
   - [2015-12](2015-12)
